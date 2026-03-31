@@ -1,0 +1,34 @@
+/*node list and class list in javascript
+node list:
+.button{
+    background-color:rgb(200, 6, 200);
+    color :white;
+    border:none;
+    font-size:3rem;
+    margin: 10px;
+    padding: 15px 10px;
+    border-radius:10px;
+}
+
+class list:*/
+#button{
+    font-size:3rem;
+    border:none;
+    padding:10px 15px;
+    border-radius:10px;
+}
+
+.attached{
+    background-color:rgb(170, 92, 243);
+    color:white;
+}
+
+.hover{
+    font-weight: bold;
+    background-color: blue;
+}
+
+.disabled{
+    background-color: green;
+    color:aqua;
+}

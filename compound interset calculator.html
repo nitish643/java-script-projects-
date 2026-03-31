@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head> 
+        <style>
+            body{
+                background-color:rgb(239, 207, 212);
+            }
+            div{
+                background-color: rgba(243, 43, 76, 0.642);
+                width:400px;
+                padding:10px;
+                border:solid;
+                border-color:black;
+                border-radius: 10px;
+                box-shadow: 10px 10px 5px rgba(0,0,0,0.5);
+            }
+            p{
+                font-size:20px;
+            }
+            input[type='number']{
+                border-radius: 7px;
+                font-size: 15px;
+                height: 20px;
+                border: none;
+            }
+            button{
+                background-color: green;
+                color: white;
+                border-radius: 5px;
+                padding: 5px;
+                cursor: pointer;
+            }
+            button:hover{
+                background-color: darkgreen;
+            }
+        </style>
+    </head>
+    <body>
+        <script src="compound interset calculator.js"></script>
+        <center>
+        <h1>Compound interest calculator</h1>  
+        <div>      
+        <p>principle amount:</p>
+        <input type='number' min="1" id="pamt" placeholder="principle amount"><br>
+        <p>interest rate:</p>
+        <input type="number" min="1" id="intr" placeholder="interest rate"><br>
+        <p>number of years:</p>
+        <input type="number" min="1" id="years" placeholder="no of years"><br><br>
+        <input type="radio" id="m" name="frequency"><label for="m" >monthly</label>
+        <input type="radio" id="q" name="frequency"><label for='q' >quarterly</label>
+        <input type="radio" id="h" name="frequency"><label for='h' >half yearly</label>
+        <input type="radio" id="y" name="frequency"><label for='y' >yearly</label><br>
+        <h2>select currecy type</h2>
+        <input type="radio" id="dollar" name="currency"><label for="dollar">Dollar</label>
+        <input type="radio" id="euro" name="currency"><label for="euro">Euro</label>
+        <input type="radio" id="rupee" name="currency"><label for="rupee">Rupee</label>
+        <br><br>
+        <button onclick="calculate()">Calculate</button>
+        <p id="result">0</p>
+        </div>
+        </center>
+        </body>
+</html>

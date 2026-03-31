@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ping pong game</title>
+        <style>
+            body{
+                background-color: greenyellow;
+            }
+            #maincontainer{
+                text-align: center;
+            }
+            #gamecontainer{
+                border:3px solid black;
+
+            }
+            #gamescore{
+                font-family:cursive;
+                font-size: 75px;
+            }
+            #gamerestart{
+                font-family:cursive;
+                border:3px solid black;
+                width: 100px;
+                margin:0 auto;
+                cursor:pointer;
+                font-size:20px;
+                border-radius: 10px;
+                padding:5px;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="maincontainer">
+        <canvas id="gamecontainer" width="450" height="450"></canvas>
+        <div id="gamescore">0:0</div>
+        <div id="gamerestart">restart</div>
+        </div>
+        <script src="ping pong.js"></script>
+    </body>
+</html>

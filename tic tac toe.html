@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Tic Tac Toe</title>
+    <style>
+        #maincontainer {
+            text-align: center;
+            font-family: cursive;
+        }
+        .cell {
+            border: 3px solid black;
+            width: 100px;
+            height: 100px;
+            box-shadow:0 0 0 3px;
+            line-height: 75px;
+            font-size:70px;
+            cursor:pointer;
+        }
+        #gamecells {
+            display: grid;
+            grid-template-columns: repeat(3, auto);
+            width: 300px;
+            margin:auto;
+        }
+        h2{
+            font-size: 35px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="maincontainer">
+            <h1>Tic Tac Toe</h1>
+        <div id="gamecells">
+            <div class="cell" classIndex="0"></div>
+            <div class="cell" classIndex="1"></div>
+            <div class="cell" classIndex="2"></div>
+            <div class="cell" classIndex="3"></div>
+            <div class="cell" classIndex="4"></div>
+            <div class="cell" classIndex="5"></div>
+            <div class="cell" classIndex="6"></div>
+            <div class="cell" classIndex="7"></div>
+            <div class="cell" classIndex="8"></div>
+        </div>
+        <h2 id="gamestatus"></h2>
+        <button id="resetbtn">Reset Game</button>
+    </div>
+    <script src="tic tac toe.js"></script>
+</body>
+
+</html>

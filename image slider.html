@@ -1,0 +1,69 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            
+            .slider{
+                position:relative;
+                width: 80%;
+                height: 600px;
+                margin:auto;
+                overflow: hidden;
+            }
+            .imageslider{
+                width: 100%;
+                height: 100%;
+            }
+            .slider img{
+                width:100%;
+                height:100%;
+                display:none;
+                object-fit: contain;
+            }
+            img.showslide{
+                display:block;
+                animation: fade 1.5s;
+            }
+            .slider button{
+                position:absolute;
+                top:50%;
+                transform: translateY(-50%);
+                font-size: 3rem;
+                border:none;
+                cursor:pointer;
+                background:rgba(0,0,0,0.5);
+                color:white;
+                padding: 10px 15px;
+            }
+            .prev{
+                left:0;
+            }
+            .next{
+                right:0;
+            }
+            @keyframes fade{
+                from{opacity:0.4;}
+                to{opacity:1;}
+            }
+        </style>
+    </head>
+    <body>
+        <div class="slider">
+            <div class="imageslider">
+                <img src='1bb8faefe115b0eb9ff2c06a9ea8a602.jpg' alt="image1" class="slideimage">
+                <img src="90c16dc0118c71cc2b33bc479f911d2b.jpg" alt="image2" class="slideimage">
+                <img src="645597a6b4944f3663864c05bf9fc0b0.jpg" alt="image3" class="slideimage">
+                <img src="94426147b6d809aae181b536e7f209e9.jpg" alt="image4" class="slideimage">
+                <img src="avengers.jpg" alt="image5" class="slideimage">
+                <img src="fab36c70f90686f38c4b3d943284912a.jpg" alt="image6" class="slideimage">
+                <img src="luffy.jpeg" alt="image7" class="slideimage">
+            </div>
+            <button class="prev" onclick="prevslide()">&#10094</button>
+            <button  class="next" onclick="nextslide()">&#10095</button>
+        </div>
+         <script src="image slider.js"></script>
+
+    </body>
+</html>

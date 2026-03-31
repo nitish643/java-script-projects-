@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body{
+                background-color: pink;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            h1{
+                margin:50px auto;
+            }
+            .container{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                width: 350px;
+                height: 200px;
+                margin: 50px auto;
+                background-color: pink;
+                border:solid;
+                border-radius: 40px;
+                box-shadow: 10px 10px 10px rgba(0,0,0,0.7);
+            }
+            .controls{
+                display: flex;
+                flex-direction: row;
+                margin:-10px auto;
+                gap:5px;
+                transition: background-color 1s ease;
+
+            }
+            p{
+                color:rgba(0,0,0,.8);
+                text-shadow:5px 5px 5px rgba(0,0,0,.5);
+                font-size:3em;
+                font-weight: bold;
+            }
+            button{
+                width: 85px;
+                height: 40px;
+                font-size: 1.2em;
+                border:none;
+                border-radius: 10px;
+                cursor:pointer
+            }
+            #start{
+                background-color: green;
+                color:white;            
+            }
+            #start:hover{
+                background-color: rgb(34, 241, 34);
+            }
+            #stop{
+                background-color:red;
+                color:white;
+            }
+            #stop:hover{
+                background-color: rgb(245, 55, 55);
+            }
+            #reset{
+                background-color: blue;
+                color:white;
+            }
+            #reset:hover{
+                background-color: rgb(55, 55, 244);
+            }
+        </style>
+    </head>
+    <body>
+        <h1 style="text-align:center;">Stop Watch</h1>
+        <div class="container">
+        <p>00:00:00:00</p>
+        <div class="controls">
+            <button id="start">start</button>
+            <button id="stop">stop</button>
+            <button id="reset">reset</button>
+        </div>
+        </div>
+        <script src="stop watch.js"></script>
+    </body>
+</html>
